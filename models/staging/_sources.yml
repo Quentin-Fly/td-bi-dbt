@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: supermarket
+    database: SUPERMARKET
+    schema: PUBLIC
+    tables:
+      - name: SUPERMARKET
